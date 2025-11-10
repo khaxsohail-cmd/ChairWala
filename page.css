@@ -1,0 +1,26 @@
+/* Simple page styles for About/Service/Contact */
+.section h1 {
+  margin-bottom: 8px;
+}
+.section p {
+  line-height: 1.6;
+}
+.section ul {
+  padding-left: 18px;
+}
+.section input,
+.section textarea {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+}
+.section button {
+  align-self: start;
+}
+
+@media (max-width: 800px) {
+  main .container > div[style] {
+    grid-template-columns: 1fr !important;
+  }
+}

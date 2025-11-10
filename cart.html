@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart - ChairWala</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="images/logo1.png">
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="cart.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ✅ Navbar dynamically load hoga script.js se -->
+    <header class="navbar">
+      <div class="container nav-inner">
+         <a href="index.html" id="logo1" class="logo">
+          <img src="images/logo1.png" alt="ChairWala Logo" />
+          <span class="logo-text">ChairWala</span>
+        </a>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li class="has-dropdown">
+              <a href="#">Product</a>
+              <ul class="dropdown" id="productDropdown"></ul>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="ourwork.html">OurWork</a></li>
+          </ul>
+        </nav>
+        <a class="cart-link" href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container cart-page">
+      <h1 class="section-title">Your Cart</h1>
+      <div id="cartItems" class="cart-items"></div>
+    </main>
+
+    <!-- ✅ Floating WhatsApp / Call Buttons -->
+    <div class="floating-actions">
+      <a id="waFloat" class="fab whatsapp" href="#" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <a id="callFloat" class="fab call" href="#" aria-label="Call">
+        <i class="fa-solid fa-phone"></i>
+      </a>
+    </div>
+
+    <!-- ✅ Footer dynamically load hoga -->
+    <footer id="siteFooter" class="site-footer"></footer>
+
+    <!-- ✅ Scripts -->
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+  </body>
+</html>

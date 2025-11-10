@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChairWala - Service</title>
+     <link rel="icon" type="image/png" sizes="512x512" href="images/logo1.png">
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="ourwork.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  </head>
+<body>
+
+
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" id="logo1" class="logo">
+          <img src="images/logo1.png" alt="ChairWala Logo" />
+          <span class="logo-text">ChairWala</span>
+        </a>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li class="has-dropdown">
+              <a href="#">Product</a>
+              <ul class="dropdown" id="productDropdown"></ul>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="ourwork.html">OurWork</a></li>
+          </ul>
+        </nav>
+        
+        <a class="cart-link" href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+        <!-- Mobile toggle button (right aligned) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+
+     <header class="work-header">
+    <h1>Our Work</h1>
+    <p>Showcasing our premium chair and workspace installations.</p>
+  </header>
+
+  <main class="work-gallery">
+    <img src="images/OurWork/img1.webp" alt="Office Setup" />
+    <img src="images/OurWork/img2.webp" alt="Custom Chair Design" />
+    <img src="images/OurWork/img3.jpg" alt="Conference Room" />
+    <img src="images/OurWork/img4.jpg" alt="Home Office Setup" />
+    <img src="images/OurWork/img5.jpg" alt="Corporate Workspace" />
+    <img src="images/OurWork/img11.jpg" alt="Startup Office" />
+    <img src="images/OurWork/img12.jpg" alt="Startup Office" />
+    <img src="images/OurWork/img14.jpg" alt="Startup Office" />
+    <img src="images/OurWork/img15.jpg" alt="Startup Office" />
+    <img src="images/OurWork/img16.jpg" alt="Startup Office" />
+    <img src="images/OurWork/img17.jpg" alt="Startup Office" />
+    <img src="images/OurWork/img18.jpg" alt="Startup Office" />
+  </main>    
+<!-- Floating Contact Buttons -->
+   <div class="floating-actions">
+    <a id="waFloat" class="fab whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  
+    <a id="callFloat" class="fab call" href="#" aria-label="Call">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </div>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+

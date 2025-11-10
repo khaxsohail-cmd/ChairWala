@@ -1,0 +1,160 @@
+/* Hero Section Layout */
+.hero {
+  padding: 60px 0;
+  background: #f9fafb;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 50%;
+  max-width: 800px; /* keeps text width readable */
+  margin: 0 auto; /* centers horizontally */
+  padding: 0 40px; /* equal left and right spacing */
+  text-align: justify; /* aligns text edges neatly */
+}
+
+.hero-text h1 {
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+  color: #111827;
+  text-align: center; /* centers the heading */
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #374151;
+  margin-bottom: 18px;
+}
+
+
+.hero-image {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 960px) {
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-text, .hero-image {
+    flex: 1 1 100%;
+  }
+
+  .hero-image img {
+    max-width: 90%;
+  }
+
+  .hero-text {
+    padding: 0 20px; /* reduced padding */
+    max-width: 100%; /* allow full width on smaller screens */
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 30px 10px; /* reduced side padding */
+  }
+
+  .hero-text {
+    padding: 0 10px; /* further reduce gap */
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+}
+
+
+
+@media (max-width: 800px) {
+  .values { grid-template-columns: 1fr; }
+}
+* Floating Actions */
+.floating-actions {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 120;
+}
+
+.fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 26px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+/* WhatsApp button */
+.fab.whatsapp {
+  font-size: 44px;
+  text-align: center;
+  background: #25d366;
+}
+.fab.whatsapp:hover {
+  background: #20bd5a;
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(37, 211, 102, 0.4);
+}
+
+/* Call button */
+.fab.call {
+  font-size: 44px;
+  text-align: center;
+  background: #007bff;
+}
+.fab.call:hover {
+  background: #0056b3;
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(0, 123, 255, 0.4);
+}
+
+/* Make icons look crisp */
+.fab i {
+  line-height: 1;
+}
+
+
+
+
+
+
+
+
+
+

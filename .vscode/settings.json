@@ -1,0 +1,10 @@
+{
+    "files.exclude": {
+        "": true
+    },
+    "search.exclude": {
+        "": true,
+        "**/*.code-search": false,
+        "**/node_modules/**, **/dist/**, **/*.min.html": true
+    }
+}

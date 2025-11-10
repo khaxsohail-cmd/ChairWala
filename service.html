@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChairWala - Service</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="images/logo1.png">
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="services.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" id="logo1" class="logo">
+          <img src="images/logo1.png" alt="ChairWala Logo" />
+          <span class="logo-text">ChairWala</span>
+        </a>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li class="has-dropdown">
+              <a href="#">Product</a>
+              <ul class="dropdown" id="productDropdown"></ul>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html" class="active">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="ourwork.html">OurWork</a></li>
+          </ul>
+        </nav>
+        <a class="cart-link" href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <h1 class="section-title">Our Services</h1>
+        <p class="section-intro">
+          At <strong>ChairWala</strong>, we provide complete seating and furniture solutions — 
+          from office setup to repair and customization. Our expert team ensures 
+          comfort, durability, and style in every service we deliver.
+        </p>
+
+        <div class="service-list">
+          <div class="service">
+            <div class="service-text">
+              <h3>Office Setup Service</h3>
+              <p>We design and install ergonomic office chairs and layouts for maximum comfort and productivity.</p>
+              <button class="read-more-btn" data-service="office">Read More</button>
+            </div>
+            <div class="service-image">
+              <img src="images/service-1.jpeg" alt="Office Setup Service" />
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="service-text">
+              <h3>Chair Repair & Maintenance</h3>
+              <p>We restore your old chairs to look and feel brand new — saving cost and reducing waste.</p>
+              <button class="read-more-btn" data-service="repair">Read More</button>
+            </div>
+            <div class="service-image">
+              <img src="images/service-2.png" alt="Chair Repair Service" />
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="service-text">
+              <h3>Custom Furniture Design</h3>
+              <p>Our custom-made furniture fits your brand, comfort, and space perfectly.</p>
+              <button class="read-more-btn" data-service="custom">Read More</button>
+            </div>
+            <div class="service-image">
+              <img src="images/service-3.jpg" alt="Custom Furniture" />
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="service-text">
+              <h3>On-Site Assembly & Installation</h3>
+              <p>Our team ensures a perfect fit and hassle-free installation at your site.</p>
+              <button class="read-more-btn" data-service="onsite">Read More</button>
+            </div>
+            <div class="service-image">
+              <img src="images/service-4.png" alt="On-Site Assembly" />
+            </div>
+          </div>
+
+          <div class="service">
+            <div class="service-text">
+              <h3>Bulk & Corporate Orders</h3>
+              <p>Supplying premium chairs in bulk for corporates, institutions, and government offices.</p>
+              <button class="read-more-btn" data-service="bulk">Read More</button>
+            </div>
+            <div class="service-image">
+              <img src="images/service-5.jpg" alt="Bulk Corporate Orders" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Popup Modal -->
+    <div id="popupModal" class="popup">
+      <div class="popup-content">
+        <span class="close-btn">&times;</span>
+        <img id="popupImage" src="" alt="Service Image" />
+        <div class="popup-text">
+          <h3 id="popupTitle"></h3>
+          <p id="popupDescription"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Buttons -->
+    <div class="floating-actions">
+      <a id="waFloat" class="fab whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <a id="callFloat" class="fab call" href="#" aria-label="Call">
+        <i class="fa-solid fa-phone"></i>
+      </a>
+    </div>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+
+    <script>
+      const readMoreButtons = document.querySelectorAll('.read-more-btn');
+      const popup = document.getElementById('popupModal');
+      const popupImage = document.getElementById('popupImage');
+      const popupTitle = document.getElementById('popupTitle');
+      const popupDescription = document.getElementById('popupDescription');
+      const closeBtn = document.querySelector('.close-btn');
+
+      const serviceDetails = {
+        office: {
+          title: "Office Setup Service",
+          image: "images/service-1.jpeg",
+          description: "We provide full office setup solutions including ergonomic chairs, tables, and workstation arrangements that boost comfort, productivity, and aesthetics — perfect for startups and large enterprises.",
+        },
+        repair: {
+          title: "Chair Repair & Maintenance",
+          image: "images/service-2.png",
+          description: "We fix hydraulic issues, replace wheels, repair armrests, and reupholster seats to restore your chair’s comfort and extend its lifespan, saving you time and money.",
+        },
+        custom: {
+          title: "Custom Furniture Design",
+          image: "images/service-3.jpg",
+          description: "Our design team crafts bespoke chairs and furniture tailored to your space, brand, and comfort preferences — blending functionality with premium style.",
+        },
+        onsite: {
+          title: "On-Site Assembly & Installation",
+          image: "images/service-4.png",
+          description: "Our professional team delivers and assembles furniture directly at your location, ensuring safe handling, proper fitting, and complete installation.",
+        },
+        bulk: {
+          title: "Bulk & Corporate Orders",
+          image: "images/service-5.jpg",
+          description: "We provide large-scale furniture supply services for IT companies, corporates, institutions, and government offices with top-notch quality and competitive pricing.",
+        }
+      };
+
+      readMoreButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const serviceKey = btn.dataset.service;
+          const service = serviceDetails[serviceKey];
+          popupImage.src = service.image;
+          popupTitle.textContent = service.title;
+          popupDescription.textContent = service.description;
+          popup.style.display = 'flex';
+        });
+      });
+
+      closeBtn.addEventListener('click', () => popup.style.display = 'none');
+      popup.addEventListener('click', e => {
+        if (e.target === popup) popup.style.display = 'none';
+      });
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

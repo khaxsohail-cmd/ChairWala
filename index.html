@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChairWala - Home</title> 
+    <link rel="icon" type="image/png" sizes="512x512" href="images/logo1.png">
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" id="logo1" class="logo">
+          <img src="images/logo1.png" alt="ChairWala Logo" />
+          <span class="logo-text">ChairWala</span>
+        </a>
+
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li class="has-dropdown">
+              <a href="#">Product</a>
+              <ul class="dropdown" id="productDropdown">
+                <!-- Populated by JS from categories -->
+              </ul>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="ourwork.html">OurWork</a></li>
+          </ul>
+        </nav>
+        <a class="cart-link" href="cart.html"
+          >Cart <span id="cartCount" class="badge">0</span></a
+        >
+        <!-- Mobile toggle button (right aligned) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Slider -->
+      <section class="slider-section">
+        <div class="container">
+          <div class="slider" id="heroSlider">
+            <button
+              class="slider-btn prev"
+              id="slidePrev"
+              aria-label="Previous slide"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="slides" id="slides">
+              <!-- Slide 1 -->
+              <div class="slide active">
+                <img
+                  src="images/executive-chair-slider.jpg"
+                  alt="Executive Chairs Collection"
+                />
+                <div class="slide-content">
+                  <h2 class="slide-title">Executive Chairs</h2>
+                  <p class="slide-description">
+                    Premium comfort for modern executives
+                  </p>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="slide">
+                <img
+                  src="images/office-chair-slider.jpg"
+                  alt="Office Chairs Collection"
+                />
+                <div class="slide-content">
+                  <h2 class="slide-title">Office Chairs</h2>
+                  <p class="slide-description">
+                    Ergonomic design for productivity
+                  </p>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="slide">
+                <img
+                  src="images/boss-chair-slider.jpg"
+                  alt="Boss Chairs Collection"
+                />
+                <div class="slide-content">
+                  <h2 class="slide-title">Boss Chairs</h2>
+                  <p class="slide-description">Luxury seating for leaders</p>
+                </div>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="slide">
+                <img
+                  src="images/lounge-chair-slider.avif"
+                  alt="Lounge Chairs Collection"
+                />
+                <div class="slide-content">
+                  <h2 class="slide-title">Lounge Chairs</h2>
+                  <p class="slide-description">
+                    Comfortable relaxation seating
+                  </p>
+                </div>
+              </div>
+            </div>
+            <button
+              class="slider-btn next"
+              id="slideNext"
+              aria-label="Next slide"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Slide Indicators -->
+            <div class="slide-indicators">
+              <button
+                class="indicator active"
+                data-slide="0"
+                aria-label="Go to slide 1"
+              ></button>
+              <button
+                class="indicator"
+                data-slide="1"
+                aria-label="Go to slide 2"
+              ></button>
+              <button
+                class="indicator"
+                data-slide="2"
+                aria-label="Go to slide 3"
+              ></button>
+              <button
+                class="indicator"
+                data-slide="3"
+                aria-label="Go to slide 4"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container product-hero">
+        <h1 class="section-title collection-title">Our Chair Collection</h1>
+
+        <div class="product-collection">
+          <!-- Executive Chairs -->
+          <div class="product-card">
+            <img src="images/executive-chair.jpg" alt="Executive Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Executive Chairs</h3>
+              <a href="product-executive-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Office Chairs -->
+          <div class="product-card">
+            <img src="images/office-chair.jpg" alt="Office Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Office Chairs</h3>
+              <a href="product-office-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Boss Chairs -->
+          <div class="product-card">
+            <img src="images/boss-chair.webp" alt="Boss Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Boss Chairs</h3>
+              <a href="product-boss-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Lounge Chairs -->
+          <div class="product-card">
+            <img src="images/lounge_chair.jpg" alt="Lounge Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Lounge Chairs</h3>
+              <a href="product-lounge-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Salon Chairs -->
+          <div class="product-card">
+            <img src="images/salon-chair.jpg" alt="Salon Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Salon Chairs</h3>
+              <a href="product-salon-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Bar Stools -->
+          <div class="product-card">
+            <img src="images/bar-stool.jpg" alt="Bar Stools" />
+            <div class="product-info">
+              <h3 class="product-name">Bar Stools</h3>
+              <a href="product-bar-stools.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Workstation Chairs -->
+          <div class="product-card">
+            <img src="images/workstation-chair.avif" alt="Workstation Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Workstation Chairs</h3>
+              <a href="product-workstation-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Visitors Chairs -->
+          <div class="product-card">
+            <img src="images/visitor-chair.jpg" alt="Visitors Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Visitors Chairs</h3>
+              <a href="product-visitors-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Cafeteria Chairs -->
+          <div class="product-card">
+            <img src="images/cafeteria-chair.jpg" alt="Cafeteria Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Cafeteria Chairs</h3>
+              <a href="product-cafeteria-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Silk Chairs -->
+          <div class="product-card">
+            <img src="images/silk-chair.jpg" alt="Silk Chairs" />
+            <div class="product-info">
+              <h3 class="product-name">Silk Chairs</h3>
+              <a href="product-silk-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Executive Mesh Chairs -->
+          <div class="product-card">
+            <img
+              src="images/executive-mesh-chair.jpg"
+              alt="Executive Mesh Chairs"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Executive Mesh Chairs</h3>
+              <a href="product-executive-mesh-chairs.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+
+          <!-- Dining Table -->
+          <div class="product-card">
+            <img src="images/dining_table.jpg" alt="Dining Table" />
+            <div class="product-info">
+              <h3 class="product-name">Dining Table</h3>
+              <a href="product-dining-table.html" class="btn-see-more"
+                >See More</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Major Clients -->
+      <section class="section muted">
+        <div class="container">
+          <h2 class="section-title">Our Major Clients</h2>
+          <div class="grid" id="clientsGrid">
+            <div class="card">
+              <img
+                src="images/Clients/client-1.jpg"
+                alt="Client 1"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client One</div>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="images/Clients/client-2.jpg"
+                alt="Client 2"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client Two</div>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="images/Clients/client-4.png"
+                alt="Client 3"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client Three</div>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="images/Clients/client-5.png"
+                alt="Client 4"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client Four</div>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="images/Clients/client-6.png"
+                alt="Client 5"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client Five</div>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="images/Clients/client-13.jpg"
+                alt="Client 6"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client Six</div>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="images/Clients/client-14.png"
+                alt="Client 7"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client Seven</div>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="images/Clients/client-20.jpg"
+                alt="Client 7"
+                loading="lazy"
+                width="400"
+                height="200"
+              />
+              <div class="card-body">
+                <div class="card-title">Client Eight</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+   
+    </main>
+
+    <!-- Floating Contact Buttons -->
+    <div class="floating-actions">
+      <a
+        id="waFloat"
+        class="fab whatsapp"
+        href="#"
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <a id="callFloat" class="fab call" href="#" aria-label="Call">
+        <i class="fa-solid fa-phone"></i>
+      </a>
+    </div>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+
+    <script src="cart.css"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

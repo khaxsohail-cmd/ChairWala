@@ -1,0 +1,239 @@
+.section-intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ===== Service Section Layout ===== */
+.service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Text Area */
+.service-text {
+  flex: 1;
+  padding: 20px;
+}
+
+.service-text h3 {
+  font-size: 1.4rem;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.service-text p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Image Area */
+.service-image {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* center align for balanced look */
+  align-items: center;
+  padding: 10px;
+}
+
+.service-image img {
+  width: 100%;
+  max-width: 400px;   /* balanced size */
+  height: auto;       /* maintain aspect ratio */
+  aspect-ratio: 4 / 3; /* ensures balanced image proportion */
+  object-fit: cover;  /* fills the area properly */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 900px) {
+  .service {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-text {
+    padding: 16px;
+  }
+
+  .service-image {
+    justify-content: center;
+  }
+
+   .service-image img {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 10;
+    height: auto;
+  }
+}
+
+
+* Floating Actions */
+.floating-actions {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 120;
+}
+
+.fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 26px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+/* WhatsApp button */
+.fab.whatsapp {
+  font-size: 44px;
+  text-align: center;
+  background: #25d366;
+}
+.fab.whatsapp:hover {
+  background: #20bd5a;
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(37, 211, 102, 0.4);
+}
+
+/* Call button */
+.fab.call {
+  font-size: 44px;
+  text-align: center;
+  background: #007bff;
+}
+.fab.call:hover {
+  background: #0056b3;
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(0, 123, 255, 0.4);
+}
+
+/* Make icons look crisp */
+.fab i {
+  line-height: 1;
+}
+
+      .read-more-btn {
+        display: inline-block;
+        background: #2563eb;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        margin-top: 10px;
+      }
+
+      .read-more-btn:hover {
+        background: #1e40af;
+      }
+
+      /* Popup Modal */
+      .popup {
+        display: none;
+        position: fixed;
+        z-index: 999;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(17, 24, 39, 0.75);
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .popup-content {
+        background: #fff;
+        border-radius: 12px;
+        max-width: 800px;
+        width: 100%;
+        padding: 20px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        animation: fadeIn 0.3s ease;
+      }
+
+      .popup-content img {
+  max-width: 80%;              /* Limit width inside popup */
+  max-height: 320px;           /* Prevent image from becoming too tall */
+  height: auto;
+  border-radius: 12px;
+  margin: 0 auto 16px auto;    /* Center image */
+  display: block;
+  object-fit: cover;           /* Keeps proportion nicely cropped */
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+
+      .popup-text h3 {
+        font-size: 1.5rem;
+        color: #111827;
+        margin-bottom: 10px;
+      }
+
+      .popup-text p {
+        font-size: 1rem;
+        color: #374151;
+        line-height: 1.6;
+      }
+
+      .close-btn {
+        position: absolute;
+        top: 12px;
+        right: 16px;
+        font-size: 28px;
+        cursor: pointer;
+        color: #111827;
+        transition: color 0.3s ease;
+      }
+      
+      .close-btn:hover {
+        color: #dc2626;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+      }
+
+
