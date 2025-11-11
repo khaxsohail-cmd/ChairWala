@@ -567,7 +567,7 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
 
       // WhatsApp message text
-      const message = `Hello! I would like to order this product:\n\n🪑 *${name}*\n📸 Image: ${DOMAIN}/${img.getAttribute('src')}`;
+      const message = `Hello! I would like to order this product:\n\n🪑 *${name}*\n📸 Image: ${DOMAIN}/${encodeURIComponent(img.getAttribute('src'))}`;
 
       // WhatsApp link
       const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
