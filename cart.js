@@ -73,11 +73,12 @@ function renderCart() {
       const item = cart.find(i => i.id === id);
       if(item){
         const text = encodeURIComponent(`I want to order ${item.qty} of ${item.name} \nImage: ${item.image}`);
-        window.open(`https://api.whatsapp.com/send?phone=916360755688&text=${text}`, "_blank");
+        window.open(`https://api.whatsapp.com/send?phone=919930440079&text=${text}`, "_blank");
       }
     });
   });
 }
+
 
 // Add to cart
 document.querySelectorAll("[data-add-cart]").forEach(button => {

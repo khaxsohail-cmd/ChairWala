@@ -1,9 +1,9 @@
 // Configuration
 const BUSINESS_PHONE = "+9930440079"; // Edit to your phone
-const CALL_NUMBER = "+911234567890"; // Edit to your phone
+const CALL_NUMBER = "+919930440079"; // Edit to your phone
 const CONTACT_INFO = {
   address: "123, ChairWala Street, Business Park, City, State 000000",
-  phone: "+91 636075567",
+  phone: "+91 9930440079",
   email: "khaxsohail@gmail.com",
 };
 // Contact form endpoint (Google Apps Script Web App URL or SheetDB API URL)
@@ -550,7 +550,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 document.addEventListener('DOMContentLoaded', () => {
   // Apna WhatsApp number daalo (without + sign)
-  const whatsappNumber = "916360755688";
+  const whatsappNumber = "919930440079";
 
   // Har product card ke Order Now button pe click event lagao
   document.querySelectorAll('.product-card').forEach(card => {
