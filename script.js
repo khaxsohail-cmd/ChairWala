@@ -1,6 +1,9 @@
 // Configuration
 const BUSINESS_PHONE = "+9930440079"; // Edit to your phone
 const CALL_NUMBER = "+919930440079"; // Edit to your phone
+
+const DOMAIN = "https://khaxsohail-cmd.github.io/ChairWala";
+
 const CONTACT_INFO = {
   address: "123, ChairWala Street, Business Park, City, State 000000",
   phone: "+91 9930440079",
@@ -564,7 +567,7 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
 
       // WhatsApp message text
-      const message = `Hello! I would like to order this product:\n\n🪑 *${name}*\n📸 Image: ${window.location.origin}/${img.getAttribute('src')}`;
+      const message = `Hello! I would like to order this product:\n\n🪑 *${name}*\n📸 Image: ${DOMAIN}/${img.getAttribute('src')}`;
 
       // WhatsApp link
       const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
